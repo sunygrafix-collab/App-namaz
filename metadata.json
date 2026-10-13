@@ -1,0 +1,8 @@
+{
+  "name": "Namaz Lock",
+  "description": "Automatic phone locking during Salah prayer times with Adhan reminders, Qibla compass, and streak tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

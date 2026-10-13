@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Namaz Lock</string>
+    <string name="tagline">Guarding your Salah in the digital age</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_times">Schedule</string>
+    <string name="nav_qibla">Qibla</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Prayers -->
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title">Prayer in Progress</string>
+    <string name="lock_subtitle">Time to turn towards Allah (SWT)</string>
+    <string name="btn_prayer_completed">Namaz Ada Ki (Unlock)</string>
+    <string name="btn_snooze">Snooze (5 Mins)</string>
+    <string name="btn_emergency_unlock">Emergency Unlock</string>
+    <string name="emergency_dialog_title">Emergency Unlock</string>
+    <string name="emergency_dialog_desc">Triple-tap emergency access with PIN confirmation. Please only use for genuine emergencies.</string>
+    <string name="emergency_pin_hint">Enter 4-digit PIN</string>
+    <string name="emergency_pin_incorrect">Incorrect PIN. Try again.</string>
+    <string name="lock_countdown_prefix">Phone locked for</string>
+    <string name="lock_test_banner">TEST LOCK ACTIVE</string>
+    <string name="motion_detection_active">Motion detector active: Ruku/Sujud detected</string>
+
+    <!-- Permissions -->
+    <string name="perm_overlay_title">Display Over Apps</string>
+    <string name="perm_overlay_desc">Allows Namaz Lock to show the distraction-free prayer screen during Salah times.</string>
+    <string name="perm_location_title">Location Permission</string>
+    <string name="perm_location_desc">Used to calculate precise local prayer timings and exact Qibla direction.</string>
+    <string name="perm_alarm_title">Exact Alarms</string>
+    <string name="perm_alarm_desc">Guarantees prompt lock activation right as Salah begins.</string>
+    <string name="perm_notification_title">Notifications</string>
+    <string name="perm_notification_desc">Delivers Adhan calls and 2-minute lock warning alerts.</string>
+
+    <!-- Settings -->
+    <string name="settings_calc_method">Calculation Method</string>
+    <string name="settings_lock_duration">Lock Duration (Minutes)</string>
+    <string name="settings_emergency_pin">Emergency PIN</string>
+    <string name="settings_prayer_locks">Prayer-Specific Locks</string>
+    <string name="settings_audio_adhan">Adhan Audio Call</string>
+    <string name="settings_warning_notification">2-Min Advance Warning</string>
+    <string name="settings_motion_detection">Ruku / Sujud Auto-Unlock (Sensor)</string>
+    <string name="settings_test_lock">Test Lock Screen Now</string>
+</resources>
